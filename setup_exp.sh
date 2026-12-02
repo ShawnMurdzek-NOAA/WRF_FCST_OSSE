@@ -18,19 +18,19 @@ if [[ ${machine} == 'hercules' ]]; then
 	    '/work2/noaa/wrfruc/murdzek/src/HRRR/hercules/spack-stack-2.1.0/HRRR_UTILS/hrrr_process_imssnow.fd/process_NESDIS_imssnow.exe'
 	    '/work2/noaa/wrfruc/murdzek/src/HRRR/hercules/spack-stack-2.1.0/HRRR_UTILS/hrrr_process_sst.fd/process_SST.exe'
 	    '/work2/noaa/wrfruc/murdzek/src/HRRR/hercules/spack-stack-2.1.0/GSI-utils/bin/bin/read_diag_conv.x')
-  pygraf_dir='/work/noaa/wrfruc/murdzek/HRRR_OSSE/exec/PYGRAF/pygraf'
+  pygraf_dir='/work3/noaa/wrfruc/murdzek/HRRR_OSSE/exec/PYGRAF/pygraf'
   upp_exec='/work2/noaa/wrfruc/murdzek/src/HRRR/hercules/spack-stack-2.1.0/UPP/exec/upp.x'
   wps_exec=('/work2/noaa/wrfruc/murdzek/src/HRRR/hercules/spack-stack-2.1.0/hrrr_wps2.fd/WPSV3.9.1/geogrid.exe'
 	    '/work2/noaa/wrfruc/murdzek/src/HRRR/hercules/spack-stack-2.1.0/hrrr_wps2.fd/WPSV3.9.1/metgrid.exe'
-	    '/work/noaa/wrfruc/murdzek/HRRR_OSSE/exec/WPS/ungrib.exe'
+	    '/work3/noaa/wrfruc/murdzek/HRRR_OSSE/exec/WPS/ungrib.exe'
 	    '/apps/spack-managed/gcc-11.3.1/wgrib2-3.1.1-san54wih2x4r2vfpghqueep4nlwpoqic/bin/wgrib2')
   wrf_exec=('/work2/noaa/wrfruc/murdzek/src/HRRR/hercules/spack-stack-2.1.0/HRRR_UTILS/hrrr_update_bc.fd/hrrr_update_bc.exe'
 	    '/work2/noaa/wrfruc/murdzek/src/HRRR/hercules/spack-stack-2.1.0/WRFV3.9_no_pnetcdf/main/real.exe'
 	    '/work2/noaa/wrfruc/murdzek/src/HRRR/hercules/spack-stack-2.1.0/WRFV3.9_no_pnetcdf/main/wrf.exe')
-  wps_static_dir='/work/noaa/wrfruc/murdzek/HRRR_OSSE/static/WPS'
-  wrf_static_dir='/work/noaa/wrfruc/murdzek/HRRR_OSSE/static/WRF'
+  wps_static_dir='/work3/noaa/wrfruc/murdzek/HRRR_OSSE/static/WPS'
+  wrf_static_dir='/work3/noaa/wrfruc/murdzek/HRRR_OSSE/static/WRF'
   geo_em_name='geo_em.d01_modis15s_lake_Saltlake_modisalb_newtopo_newsoil_lakemod.new_GWD_fields.nc'
-  sfc_state_dir='/work/noaa/wrfruc/murdzek/HRRR_OSSE/init_sfc_state'
+  sfc_state_dir='/work3/noaa/wrfruc/murdzek/HRRR_OSSE/init_sfc_state'
 else
   echo "Machine option ${machine} is not recognized"
   exit 0

@@ -13,7 +13,7 @@
 
 <!ENTITY HOMEBASE_DIR "/work2/noaa/zrtrr/murdzek/HRRR_OSSE/syn_data_WRF_FCST_OSSE_hercules_2.1.X/spring_uas_35km/WRF_FCST_OSSE">
 <!ENTITY DATABASE_DIR "/work2/noaa/zrtrr/murdzek/HRRR_OSSE/syn_data_WRF_FCST_OSSE_hercules_2.1.X/spring_uas_35km/WRF_FCST_OSSE">
-<!ENTITY OBS_DIR "/work/noaa/wrfruc/murdzek/nature_run_spring/obs/uas_obs_35km/combine_obs/syn_bufr">
+<!ENTITY OBS_DIR "/work3/noaa/wrfruc/murdzek/nature_run_spring/obs/uas_obs_35km/combine_obs/syn_bufr">
 <!ENTITY NCL_VER "6.5.0">
 
 <!ENTITY SCRIPTS "&HOMEBASE_DIR;/bin">
@@ -36,7 +36,7 @@
 
 <!-- To use GFS and SST files that are already ungribbed, set RUN_UNGRIB to TRUE and specify the UNGRIB_DIR -->
 <!ENTITY RUN_UNGRIB "FALSE">
-<!ENTITY UNGRIB_DIR "/work/noaa/wrfruc/murdzek/HRRR_OSSE/ungribbed_data/spring">
+<!ENTITY UNGRIB_DIR "/work3/noaa/wrfruc/murdzek/HRRR_OSSE/ungribbed_data/spring">
 
 <!ENTITY AIRCRAFT_REJECT "/work2/noaa/wrfruc/murdzek/RRFS_input_data/amdar_reject_lists">
 <!ENTITY SFCOBS_USELIST "/work2/noaa/wrfruc/murdzek/RRFS_input_data/mesonet_uselists">
@@ -55,7 +55,7 @@
 <!ENTITY TOWER_NRSD "&OBS_DIR;/tower/public/netcdf">
 <!ENTITY SODAR_NRSD "&OBS_DIR;/profiler/wind/external/netcdf">
 <!ENTITY TAMDAR_DIR "&OBS_DIR;/acars/raw/netcdf">
-<!ENTITY NCEPSNOW_DIR "/work/noaa/wrfruc/murdzek/nature_run_spring/obs/synthetic_ims">
+<!ENTITY NCEPSNOW_DIR "/work3/noaa/wrfruc/murdzek/nature_run_spring/obs/synthetic_ims">
 <!ENTITY HIGHRES_SST_DIR "&SST_DIR;">
 <!ENTITY HIGHRES_SST14KM_DIR "&OBS_DIR;/lowres_sst">
 <!ENTITY GVF_DIR "/work2/noaa/wrfruc/murdzek/RRFS_input_data/gvf/grib2">
